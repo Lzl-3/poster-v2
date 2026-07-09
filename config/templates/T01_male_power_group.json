@@ -1,0 +1,34 @@
+{
+  "template_id": "T01_male_power_group",
+  "name": "Male Power Group",
+  "description": "Protagonist surrounded by allies, dominant composition",
+  "format": "16:9",
+  "composition": "heroic triangular composition, protagonist at apex",
+  "camera": "low_angle",
+  "protagonist_scale": 0.65,
+  "protagonist_position": "center",
+  "supporting_characters_min": 2,
+  "supporting_characters_max": 5,
+  "lighting": "cinematic",
+  "palette": [
+    "black",
+    "gold",
+    "red",
+    "silver"
+  ],
+  "title_zone": "bottom_center_clean",
+  "mood": [
+    "power",
+    "dominance",
+    "authority",
+    "confidence"
+  ],
+  "forbidden_elements": [
+    "text",
+    "logo",
+    "watermark",
+    "speech_bubble",
+    "ui_element"
+  ],
+  "character_count_rule": "3_to_6_total"
+}

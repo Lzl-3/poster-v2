@@ -1,0 +1,215 @@
+{
+  "run_id": "e2e_20260708_154338",
+  "started_at": "2026-07-08T15:45:07.486107",
+  "qwen_api": "http://192.168.1.88:8000/v1",
+  "qwen_model": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+  "comfyui_api": "http://192.168.1.88:8188",
+  "workflow": "config/workflows/base_cover_workflow.json",
+  "checkpoint": "RealVisXL V5.0_V5.0 (BakedVAE).safetensors",
+  "template_id": "T02_male_female_confrontation",
+  "positive_prompt": "masterpiece, best quality, highly detailed, 8k, split diagonal composition, left-right tension, dramatic lighting, volumetric lighting, teen male, cultivator, prisoner, pale face, bloodless, arms and legs nailed to the ground with chains, xianxia?? | revenge, background: xianxia, sword, coffin, color palette: crimson, silver, navy, white, mood: tension, confrontation, romance, danger, visual symbols: sword, coffin, chains, 16:9 aspect ratio, cinematic wide shot, clean empty space at bottom center for text placement",
+  "negative_prompt": "text, letters, logo, watermark, signature, speech bubble, ui element, menu bar, deformed, bad anatomy, disfigured, poorly drawn, extra limbs, fused fingers, mutated, low quality, blurry, jpeg artifacts, grainy, nsfw, nude, naked, modern buildings, technology, cars, electricity, logo, watermark, text on image, low quality, blurry",
+  "seeds": [
+    182736,
+    992134,
+    543210
+  ],
+  "facts": {
+    "protagonist": {
+      "name": "林天",
+      "gender": "male",
+      "age_group": "teen",
+      "identity": "cultivator, prisoner",
+      "appearance": "pale face, bloodless, arms and legs nailed to the ground with chains",
+      "temperament": "resilient, determined, vengeful",
+      "abilities": [
+        "Cultivation",
+        "Sword Mastery"
+      ]
+    },
+    "female_roles": [
+      "安澜"
+    ],
+    "conflict": "revenge",
+    "setting": "xianxia",
+    "visual_symbols": [
+      "sword",
+      "coffin",
+      "chains",
+      "blood",
+      "runes"
+    ],
+    "visual_forbidden": [
+      "modern buildings",
+      "technology",
+      "cars",
+      "electricity",
+      "logo",
+      "watermark",
+      "text on image",
+      "low quality",
+      "blurry"
+    ]
+  },
+  "strategy": {
+    "strategy_type": "male_female_confrontation",
+    "main_character": "林天",
+    "single_hook": "cultivator, prisoner????",
+    "main_scene": "xianxia?? | revenge",
+    "relationship_group": "安澜",
+    "primary_symbol": "sword",
+    "excluded_elements": [
+      "modern buildings",
+      "technology",
+      "cars",
+      "electricity",
+      "logo",
+      "watermark",
+      "text on image",
+      "low quality",
+      "blurry"
+    ]
+  },
+  "visual_plan": {
+    "template_id": "T02_male_female_confrontation",
+    "format": "16:9",
+    "composition": "split diagonal composition, left-right tension",
+    "camera": "eye_level",
+    "protagonist_position": "left",
+    "protagonist_scale": 0.5,
+    "supporting_characters": 1,
+    "background": "xianxia, sword, coffin",
+    "lighting": "dramatic",
+    "palette": [
+      "crimson",
+      "silver",
+      "navy",
+      "white"
+    ],
+    "title_zone": "bottom_center_clean",
+    "mood": [
+      "tension",
+      "confrontation",
+      "romance",
+      "danger"
+    ]
+  },
+  "candidates": [
+    {
+      "candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed182736_prompt-v1",
+      "template_id": "T02_male_female_confrontation",
+      "seed": 182736,
+      "prompt_version": "prompt-v1",
+      "image_path": "data\\output\\backgrounds\\e2e_20260708_154338_seed182736.png",
+      "has_text": false,
+      "width": 1344,
+      "height": 768,
+      "workflow_version": "cover-v1.0"
+    },
+    {
+      "candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed992134_prompt-v1",
+      "template_id": "T02_male_female_confrontation",
+      "seed": 992134,
+      "prompt_version": "prompt-v1",
+      "image_path": "data\\output\\backgrounds\\e2e_20260708_154338_seed992134.png",
+      "has_text": false,
+      "width": 1344,
+      "height": 768,
+      "workflow_version": "cover-v1.0"
+    },
+    {
+      "candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed543210_prompt-v1",
+      "template_id": "T02_male_female_confrontation",
+      "seed": 543210,
+      "prompt_version": "prompt-v1",
+      "image_path": "data\\output\\backgrounds\\e2e_20260708_154338_seed543210.png",
+      "has_text": false,
+      "width": 1344,
+      "height": 768,
+      "workflow_version": "cover-v1.0"
+    }
+  ],
+  "scores": [
+    {
+      "candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed182736_prompt-v1",
+      "accepted": true,
+      "total_score": 69.3,
+      "scores": {
+        "face_presence": 80.0,
+        "face_symmetry": 75.0,
+        "face_distortion": 20.0,
+        "face_quality": 78.0,
+        "hand_presence": 50.0,
+        "hand_deformity_score": 30.0,
+        "hand_quality": 70.0,
+        "ocr_text_found": 0.0,
+        "text_coverage_pct": 11.93,
+        "text_quality_score": 88.07382734995039,
+        "title_zone_clean": 20.1,
+        "title_clutter_score": 79.9,
+        "title_contrast_ratio": 58.8,
+        "composition_score": 46.6,
+        "balance_score": 6.6,
+        "focal_point_score": 48.0,
+        "composition": 47.3
+      },
+      "reject_reasons": []
+    },
+    {
+      "candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed992134_prompt-v1",
+      "accepted": true,
+      "total_score": 64.5,
+      "scores": {
+        "face_presence": 80.0,
+        "face_symmetry": 75.0,
+        "face_distortion": 20.0,
+        "face_quality": 78.0,
+        "hand_presence": 50.0,
+        "hand_deformity_score": 30.0,
+        "hand_quality": 70.0,
+        "ocr_text_found": 0.0,
+        "text_coverage_pct": 24.53,
+        "text_quality_score": 75.46561104910714,
+        "title_zone_clean": 0.0,
+        "title_clutter_score": 101.8,
+        "title_contrast_ratio": 62.6,
+        "composition_score": 46.6,
+        "balance_score": 6.6,
+        "focal_point_score": 49.6,
+        "composition": 48.1
+      },
+      "reject_reasons": []
+    },
+    {
+      "candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed543210_prompt-v1",
+      "accepted": true,
+      "total_score": 63.7,
+      "scores": {
+        "face_presence": 80.0,
+        "face_symmetry": 75.0,
+        "face_distortion": 20.0,
+        "face_quality": 78.0,
+        "hand_presence": 50.0,
+        "hand_deformity_score": 30.0,
+        "hand_quality": 70.0,
+        "ocr_text_found": 0.0,
+        "text_coverage_pct": 29.13,
+        "text_quality_score": 70.87140764508928,
+        "title_zone_clean": 0.0,
+        "title_clutter_score": 108.3,
+        "title_contrast_ratio": 45.1,
+        "composition_score": 49.4,
+        "balance_score": 9.4,
+        "focal_point_score": 44.6,
+        "composition": 47.0
+      },
+      "reject_reasons": []
+    }
+  ],
+  "best_score": 69.3,
+  "best_candidate_id": "e2e_20260708_154338_T02_male_female_confrontation_seed182736_prompt-v1",
+  "final_path": "data\\output\\final\\e2e_20260708_154338_final.png",
+  "metadata_path": "data\\metadata\\e2e_20260708_154338_metadata.json",
+  "font": "C:/Windows/Fonts/simhei.ttf",
+  "ended_at": "2026-07-08T15:45:07.486839"
+}

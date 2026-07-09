@@ -1,0 +1,34 @@
+{
+  "template_id": "T02_male_female_confrontation",
+  "name": "Male-Female Confrontation",
+  "description": "Protagonist facing off against female antagonist/rival",
+  "format": "16:9",
+  "composition": "split diagonal composition, left-right tension",
+  "camera": "eye_level",
+  "protagonist_scale": 0.5,
+  "protagonist_position": "left",
+  "supporting_characters_min": 0,
+  "supporting_characters_max": 3,
+  "lighting": "dramatic",
+  "palette": [
+    "crimson",
+    "silver",
+    "navy",
+    "white"
+  ],
+  "title_zone": "bottom_center_clean",
+  "mood": [
+    "tension",
+    "confrontation",
+    "romance",
+    "danger"
+  ],
+  "forbidden_elements": [
+    "text",
+    "logo",
+    "watermark",
+    "speech_bubble",
+    "ui_element"
+  ],
+  "character_count_rule": "2_to_4_total"
+}

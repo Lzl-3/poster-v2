@@ -1,0 +1,34 @@
+{
+  "template_id": "T03_counterattack_battle",
+  "name": "Counterattack Battle",
+  "description": "Action-packed battle scene with protagonist in comeback",
+  "format": "16:9",
+  "composition": "dynamic diagonal action, motion blur direction",
+  "camera": "dutch_angle",
+  "protagonist_scale": 0.55,
+  "protagonist_position": "center_forward",
+  "supporting_characters_min": 0,
+  "supporting_characters_max": 4,
+  "lighting": "backlit",
+  "palette": [
+    "orange",
+    "black",
+    "steel_blue",
+    "gold"
+  ],
+  "title_zone": "bottom_center_clean",
+  "mood": [
+    "action",
+    "comeback",
+    "explosive",
+    "triumph"
+  ],
+  "forbidden_elements": [
+    "text",
+    "logo",
+    "watermark",
+    "speech_bubble",
+    "ui_element"
+  ],
+  "character_count_rule": "1_to_5_total"
+}

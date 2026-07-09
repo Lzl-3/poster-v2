@@ -1,0 +1,96 @@
+{
+  "status": "success",
+  "data": {
+    "job_id": "verify-novel-003",
+    "facts": {
+      "protagonist": {
+        "name": "王大山",
+        "gender": "male",
+        "age_group": "young_adult",
+        "identity": "hunter, reborn soul",
+        "appearance": "tall and muscular before death, now ragged but strong",
+        "temperament": "rebellious, decisive, vengeful, protective",
+        "abilities": [
+          "archery",
+          "hunting",
+          "combat"
+        ]
+      },
+      "female_roles": [
+        "林柔"
+      ],
+      "conflict": "survival",
+      "setting": "xianxia",
+      "visual_symbols": [
+        "rabbit",
+        "deer",
+        "snow",
+        "bow and arrow",
+        "system interface"
+      ],
+      "visual_forbidden": [
+        "modern buildings",
+        "cars",
+        "smartphones",
+        "electricity grids",
+        "logo",
+        "watermark",
+        "text on image",
+        "low quality",
+        "blurry"
+      ]
+    },
+    "strategy": {
+      "strategy_type": "counterattack_battle",
+      "main_character": "王大山",
+      "single_hook": "hunter, reborn soul????",
+      "main_scene": "xianxia?? | survival",
+      "relationship_group": "林柔",
+      "primary_symbol": "rabbit",
+      "excluded_elements": [
+        "modern buildings",
+        "cars",
+        "smartphones",
+        "electricity grids",
+        "logo",
+        "watermark",
+        "text on image",
+        "low quality",
+        "blurry"
+      ]
+    },
+    "visual_plan": {
+      "template_id": "T03_counterattack_battle",
+      "format": "16:9",
+      "composition": "dynamic diagonal action, motion blur direction",
+      "camera": "dutch_angle",
+      "protagonist_position": "center_forward",
+      "protagonist_scale": 0.55,
+      "supporting_characters": 1,
+      "background": "xianxia, rabbit, deer",
+      "lighting": "backlit",
+      "palette": [
+        "orange",
+        "black",
+        "steel_blue",
+        "gold"
+      ],
+      "title_zone": "bottom_center_clean",
+      "mood": [
+        "action",
+        "comeback",
+        "explosive",
+        "triumph"
+      ]
+    },
+    "prompt_bundle": {
+      "positive_prompt": "masterpiece, best quality, highly detailed, 8k, dynamic diagonal action, motion blur direction, backlit lighting, volumetric lighting, young_adult male, hunter, reborn soul, tall and muscular before death, now ragged but strong, xianxia?? | survival, background: xianxia, rabbit, deer, color palette: orange, black, steel_blue, gold, mood: action, comeback, explosive, triumph, visual symbols: rabbit, deer, snow, 16:9 aspect ratio, cinematic wide shot, clean empty space at bottom center for text placement, scene moment 1: 惩戒·飞脚, rage confrontation, scene 1 visuals: 飞脚, 跪地, 捂腹, scene moment 2: 猎杀·灰影, awe battle_climax, scene 2 visuals: 残雪, 灰影, 长弓, scene moment 3: 觉醒·夺肉, determination confrontation, scene 3 visuals: 破草席, 雪白肌肤, 红印子, narrative tension, dramatic atmosphere",
+      "negative_prompt": "text, letters, logo, watermark, signature, speech bubble, ui element, menu bar, deformed, bad anatomy, disfigured, poorly drawn, extra limbs, fused fingers, mutated, low quality, blurry, jpeg artifacts, grainy, nsfw, nude, naked, modern buildings, cars, smartphones, electricity grids, logo, watermark, text on image, low quality, blurry",
+      "prompt_version": "prompt-v1",
+      "forbidden_text_terms": [
+        "第1章  弟妹求肉？",
+        "“大哥，你之前打的肉呢？”"
+      ]
+    }
+  }
+}

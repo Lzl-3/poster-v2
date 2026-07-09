@@ -1,0 +1,87 @@
+{
+  "status": "success",
+  "data": {
+    "job_id": "verify-novel-004",
+    "facts": {
+      "protagonist": {
+        "name": "王辰",
+        "gender": "unknown",
+        "age_group": "unknown",
+        "identity": "王辰",
+        "appearance": "",
+        "temperament": "",
+        "abilities": []
+      },
+      "female_roles": [
+        "脸上闪过",
+        "的意识再",
+        "你这女人",
+        "到底知不",
+        "身上"
+      ],
+      "conflict": "survival",
+      "setting": "fantasy",
+      "visual_symbols": [
+        "剑",
+        "月",
+        "血",
+        "火"
+      ],
+      "visual_forbidden": [
+        "logo",
+        "watermark",
+        "blurry",
+        "low quality",
+        "modern buildings"
+      ]
+    },
+    "strategy": {
+      "strategy_type": "male_female_confrontation",
+      "main_character": "王辰",
+      "single_hook": "王辰????",
+      "main_scene": "fantasy?? | survival",
+      "relationship_group": "脸上闪过 + 的意识再 + 你这女人",
+      "primary_symbol": "剑",
+      "excluded_elements": [
+        "logo",
+        "watermark",
+        "blurry",
+        "low quality",
+        "modern buildings"
+      ]
+    },
+    "visual_plan": {
+      "template_id": "T02_male_female_confrontation",
+      "format": "16:9",
+      "composition": "split diagonal composition, left-right tension",
+      "camera": "eye_level",
+      "protagonist_position": "left",
+      "protagonist_scale": 0.5,
+      "supporting_characters": 3,
+      "background": "fantasy, 剑, 月",
+      "lighting": "dramatic",
+      "palette": [
+        "crimson",
+        "silver",
+        "navy",
+        "white"
+      ],
+      "title_zone": "bottom_center_clean",
+      "mood": [
+        "tension",
+        "confrontation",
+        "romance",
+        "danger"
+      ]
+    },
+    "prompt_bundle": {
+      "positive_prompt": "masterpiece, best quality, highly detailed, 8k, split diagonal composition, left-right tension, dramatic lighting, volumetric lighting, 王辰, fantasy?? | survival, background: fantasy, 剑, 月, color palette: crimson, silver, navy, white, mood: tension, confrontation, romance, danger, visual symbols: 剑, 月, 血, 16:9 aspect ratio, cinematic wide shot, clean empty space at bottom center for text placement, scene moment 1: 圣女·沦陷, despair betrayal, scene 1 visuals: 帝戒, 刺眼白光, 简陋茅屋, scene moment 2: 天降·道侣, determination intimate_moment, scene 2 visuals: 茅草屋, 石床, 赤身, scene moment 3: 邪少·逼宫, tension confrontation, scene 3 visuals: 踹开的木门, 邪笑, 阴影, narrative tension, dramatic atmosphere",
+      "negative_prompt": "text, letters, logo, watermark, signature, speech bubble, ui element, menu bar, deformed, bad anatomy, disfigured, poorly drawn, extra limbs, fused fingers, mutated, low quality, blurry, jpeg artifacts, grainy, nsfw, nude, naked, logo, watermark, blurry, low quality, modern buildings",
+      "prompt_version": "prompt-v1",
+      "forbidden_text_terms": [
+        "第1章  天降道侣？",
+        "“合欢宗乃是以双修提升实力，进而跻身十大宗门前三，入门弟子都要配对成道侣。”"
+      ]
+    }
+  }
+}

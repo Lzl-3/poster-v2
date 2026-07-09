@@ -1,0 +1,81 @@
+{
+  "job_id": "zhumen-chungui-v1",
+  "facts": {
+    "protagonist": {
+      "name": "季含漪",
+      "gender": "unknown",
+      "age_group": "unknown",
+      "identity": "student",
+      "appearance": "",
+      "temperament": "",
+      "abilities": []
+    },
+    "female_roles": [
+      "一个人在",
+      "在雪里可",
+      "和表姑娘",
+      "低垂的脸",
+      "是大爷亲",
+      "还是听"
+    ],
+    "conflict": "survival",
+    "setting": "ancient",
+    "visual_symbols": [
+      "铜镜",
+      "与谢玉",
+      "玉树"
+    ],
+    "visual_forbidden": [
+      "logo",
+      "watermark",
+      "blurry",
+      "low quality",
+      "text on image",
+      "modern buildings",
+      "technology"
+    ]
+  },
+  "strategy": {
+    "strategy_type": "male_female_confrontation",
+    "main_character": "季含漪",
+    "single_hook": "student????",
+    "main_scene": "ancient?? | survival",
+    "relationship_group": "一个人在 + 在雪里可 + 和表姑娘",
+    "primary_symbol": "铜镜",
+    "excluded_elements": [
+      "logo",
+      "watermark",
+      "blurry",
+      "low quality",
+      "text on image",
+      "modern buildings",
+      "technology"
+    ]
+  },
+  "visual_plan": {
+    "template_id": "T02_male_female_confrontation",
+    "format": "16:9",
+    "composition": "split diagonal composition, left-right tension",
+    "camera": "eye_level",
+    "protagonist_position": "left",
+    "protagonist_scale": 0.5,
+    "supporting_characters": 1,
+    "background": "ancient, 铜镜, 与谢玉",
+    "lighting": "dramatic",
+    "palette": [
+      "crimson",
+      "silver",
+      "navy",
+      "white"
+    ],
+    "title_zone": "bottom_center_clean",
+    "mood": [
+      "tension",
+      "confrontation",
+      "romance",
+      "danger"
+    ]
+  },
+  "positive_prompt": "masterpiece, best quality, highly detailed, 8k, high-end Chinese costume drama still, cinematic live-action realism, realistic human anatomy, natural facial proportions, detailed skin texture, individual hair strands, layered fabric materials, fine embroidery, natural cloth folds, physically accurate metal reflections, realistic weapon structure, controlled cinematic lighting, foreground midground background separation, subtle film grain, coherent color grading, premium streaming drama key visual, single decisive story moment, full-frame composition, no reserved text area, split diagonal composition, left-right tension, dramatic lighting, volumetric lighting, cinematic rim light, student, ancient?? | survival, background: ancient, 铜镜, 与谢玉, color palette: crimson, silver, navy, white, mood: tension, confrontation, romance, danger, visual symbols: 铜镜, 与谢玉, 玉树, 16:9 aspect ratio, cinematic wide shot, full-frame composition, no empty space for text, narrative tension, dramatic atmosphere",
+  "negative_prompt": "text, title, subtitle, caption, letters, words, typography, Chinese characters, English letters, logo, watermark, signature, poster text, UI elements, frame, border, speech bubble, menu bar, duplicate person, cloned face, same face, repeated character, character lineup, character sheet, triptych, collage, split screen, anime, manga, cartoon, game character selection screen, plastic skin, wax figure, fake CGI, bad anatomy, deformed hands, extra fingers, missing fingers, deformed, disfigured, poorly drawn, extra limbs, fused fingers, mutated, low quality, blurry, jpeg artifacts, grainy, malformed weapon, bent sword, floating weapon, messy costume texture, random glowing patterns, fake blood splash, empty bottom area, blank title area, nsfw, nude, naked, logo, watermark, blurry, low quality, text on image, modern buildings, technology"
+}

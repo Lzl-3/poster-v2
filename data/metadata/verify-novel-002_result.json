@@ -1,0 +1,95 @@
+{
+  "status": "success",
+  "data": {
+    "job_id": "verify-novel-002",
+    "facts": {
+      "protagonist": {
+        "name": "林天",
+        "gender": "male",
+        "age_group": "teen",
+        "identity": "cultivator, prisoner",
+        "appearance": "pale face, bloodless, arms and legs nailed to the ground with chains",
+        "temperament": "resilient, defiant, determined",
+        "abilities": [
+          "Cultivation",
+          "Sword Mastery"
+        ]
+      },
+      "female_roles": [
+        "安澜"
+      ],
+      "conflict": "revenge",
+      "setting": "xianxia",
+      "visual_symbols": [
+        "sword",
+        "coffin",
+        "chains",
+        "blood",
+        "dual eyes"
+      ],
+      "visual_forbidden": [
+        "modern buildings",
+        "technology",
+        "cars",
+        "electricity",
+        "logo",
+        "watermark",
+        "text on image",
+        "low quality",
+        "blurry"
+      ]
+    },
+    "strategy": {
+      "strategy_type": "male_female_confrontation",
+      "main_character": "林天",
+      "single_hook": "cultivator, prisoner????",
+      "main_scene": "xianxia?? | revenge",
+      "relationship_group": "安澜",
+      "primary_symbol": "sword",
+      "excluded_elements": [
+        "modern buildings",
+        "technology",
+        "cars",
+        "electricity",
+        "logo",
+        "watermark",
+        "text on image",
+        "low quality",
+        "blurry"
+      ]
+    },
+    "visual_plan": {
+      "template_id": "T02_male_female_confrontation",
+      "format": "16:9",
+      "composition": "split diagonal composition, left-right tension",
+      "camera": "eye_level",
+      "protagonist_position": "left",
+      "protagonist_scale": 0.5,
+      "supporting_characters": 1,
+      "background": "xianxia, sword, coffin",
+      "lighting": "dramatic",
+      "palette": [
+        "crimson",
+        "silver",
+        "navy",
+        "white"
+      ],
+      "title_zone": "bottom_center_clean",
+      "mood": [
+        "tension",
+        "confrontation",
+        "romance",
+        "danger"
+      ]
+    },
+    "prompt_bundle": {
+      "positive_prompt": "masterpiece, best quality, highly detailed, 8k, split diagonal composition, left-right tension, dramatic lighting, volumetric lighting, teen male, cultivator, prisoner, pale face, bloodless, arms and legs nailed to the ground with chains, xianxia?? | revenge, background: xianxia, sword, coffin, color palette: crimson, silver, navy, white, mood: tension, confrontation, romance, danger, visual symbols: sword, coffin, chains, 16:9 aspect ratio, cinematic wide shot, clean empty space at bottom center for text placement, scene moment 1: 断臂·夺剑, determination transformation, scene 1 visuals: 断臂, 鲜血, 三尺阔剑, scene moment 2: 棺樽·封印, awe discovery, scene 2 visuals: 黑色棺樽, 白色棺樽, 符文阵法, scene moment 3: 血印·走火, fear betrayal, scene 3 visuals: 血印, 灰瞳, 魔气, narrative tension, dramatic atmosphere",
+      "negative_prompt": "text, letters, logo, watermark, signature, speech bubble, ui element, menu bar, deformed, bad anatomy, disfigured, poorly drawn, extra limbs, fused fingers, mutated, low quality, blurry, jpeg artifacts, grainy, nsfw, nude, naked, modern buildings, technology, cars, electricity, logo, watermark, text on image, low quality, blurry",
+      "prompt_version": "prompt-v1",
+      "forbidden_text_terms": [
+        "第1章  葬神箓！",
+        "玄灵大陆！"
+      ]
+    }
+  }
+}

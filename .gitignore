@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+!.env.example
+
+# Output (large images)
+data/output/backgrounds/
+data/output/final/
+data/output/verify_titles/
+
+# Cache
+.pytest_cache/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Worktrees
+worktrees/
+
+# Logs
+logs/

@@ -1,0 +1,99 @@
+{
+  "job_id": "wujin-v1",
+  "title": "开局一家五金店，顾客问我买航母",
+  "subtitle": "龙国，阳城市，老城区。",
+  "extraction": {
+    "status": "llm_success",
+    "source": "llm",
+    "confidence": null,
+    "schema_valid": true
+  },
+  "facts": {
+    "protagonist": {
+      "name": "陆友",
+      "gender": "male",
+      "age_group": "young_adult",
+      "identity": "五金店老板",
+      "appearance": "年轻男子，穿着普通，坐在老旧藤椅上",
+      "temperament": "咸鱼心态, 淡定, 自信",
+      "abilities": [
+        "系统具现化商品",
+        "销售奇才"
+      ]
+    },
+    "female_roles": [],
+    "conflict": "survival",
+    "setting": "urban",
+    "visual_symbols": [
+      "老旧藤椅",
+      "螺丝刀",
+      "短视频APP",
+      "布袋",
+      "手帕包着的小零件"
+    ],
+    "visual_forbidden": [
+      "logo",
+      "watermark",
+      "text on image",
+      "low quality",
+      "blurry"
+    ]
+  },
+  "strategy": {
+    "strategy_type": "counterattack_battle",
+    "main_character": "陆友",
+    "single_hook": "五金店老板????",
+    "main_scene": "urban?? | survival",
+    "relationship_group": "",
+    "primary_symbol": "老旧藤椅",
+    "excluded_elements": [
+      "logo",
+      "watermark",
+      "text on image",
+      "low quality",
+      "blurry"
+    ]
+  },
+  "visual_plan": {
+    "template_id": "T03_counterattack_battle",
+    "format": "16:9",
+    "composition": "dynamic diagonal action, motion blur direction",
+    "camera": "dutch_angle",
+    "protagonist_position": "center_forward",
+    "protagonist_scale": 0.55,
+    "supporting_characters": 0,
+    "background": "urban, 老旧藤椅, 螺丝刀",
+    "lighting": "backlit",
+    "palette": [
+      "orange",
+      "black",
+      "steel_blue",
+      "gold"
+    ],
+    "title_zone": "bottom_center_clean",
+    "mood": [
+      "action",
+      "comeback",
+      "explosive",
+      "triumph"
+    ]
+  },
+  "positive_prompt": "masterpiece, best quality, highly detailed, 8k, high-end Chinese costume drama still, cinematic live-action realism, realistic human anatomy, natural facial proportions, detailed skin texture, individual hair strands, layered fabric materials, fine embroidery, natural cloth folds, physically accurate metal reflections, realistic weapon structure, controlled cinematic lighting, foreground midground background separation, subtle film grain, coherent color grading, premium streaming drama key visual, single decisive story moment, full-frame composition, no reserved text area, dynamic diagonal action, motion blur direction, backlit lighting, volumetric lighting, cinematic rim light, young_adult male, 五金店老板, 年轻男子，穿着普通，坐在老旧藤椅上, urban?? | survival, background: urban, 老旧藤椅, 螺丝刀, color palette: orange, black, steel_blue, gold, mood: action, comeback, explosive, triumph, visual symbols: 老旧藤椅, 螺丝刀, 短视频APP, 16:9 aspect ratio, cinematic wide shot, full-frame composition, no empty space for text, narrative tension, dramatic atmosphere",
+  "negative_prompt": "text, title, subtitle, caption, letters, words, typography, Chinese characters, English letters, logo, watermark, signature, poster text, UI elements, frame, border, speech bubble, menu bar, duplicate person, cloned face, same face, repeated character, character lineup, character sheet, triptych, collage, split screen, anime, manga, cartoon, game character selection screen, plastic skin, wax figure, fake CGI, bad anatomy, deformed hands, extra fingers, missing fingers, deformed, disfigured, poorly drawn, extra limbs, fused fingers, mutated, low quality, blurry, jpeg artifacts, grainy, malformed weapon, bent sword, floating weapon, messy costume texture, random glowing patterns, fake blood splash, empty bottom area, blank title area, nsfw, nude, naked, logo, watermark, text on image, low quality, blurry",
+  "generation": {
+    "job_id": "wujin-v1",
+    "candidates": [
+      {
+        "candidate_id": "wujin-v1_T03_counterattack_battle_seed42_prompt-v2-clean",
+        "template_id": "T03_counterattack_battle",
+        "seed": 42,
+        "prompt_version": "prompt-v2-clean",
+        "image_path": "data\\output\\backgrounds\\wujin-v1_seed42.png",
+        "has_text": false,
+        "width": 1920,
+        "height": 1088,
+        "workflow_version": "cover-v1.0"
+      }
+    ]
+  }
+}

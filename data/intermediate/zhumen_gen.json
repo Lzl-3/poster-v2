@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "data": {
+    "job_id": "zhumen-v1",
+    "candidates": [
+      {
+        "candidate_id": "zhumen-v1_T02_male_female_confrontation_seed42_prompt-v2-clean",
+        "template_id": "T02_male_female_confrontation",
+        "seed": 42,
+        "prompt_version": "prompt-v2-clean",
+        "image_path": "data\\output\\backgrounds\\zhumen-v1_seed42.png",
+        "has_text": false,
+        "width": 1920,
+        "height": 1088,
+        "workflow_version": "cover-v1.0"
+      }
+    ]
+  }
+}
